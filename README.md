@@ -1,9 +1,9 @@
 <div align="center">
-
 <p align="center">
   <img src="assets/github-banner.png"
        alt="Khalid Abdelrahman | Technology Advisory"
-       width="500">
+       width="500"
+       height="160">
 </p>
 <br>
 
