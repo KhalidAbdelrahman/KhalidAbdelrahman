@@ -5,20 +5,12 @@
 
 ### Technology Advisory | AI, Cloud & Security
 
-**Presales Consultant | Microsoft AI & Cloud Solutions**
-
-📍 Cairo, Egypt
+**Enterprise AI · Microsoft Cloud · Cybersecurity · Solution Consulting**
 
 *Connecting business challenges with technology that makes sense.*
 
 </div>
-<br>
 
-### Presales Consultant | Microsoft AI & Cloud Solutions
-
-**Enterprise AI · Microsoft Cloud · Cybersecurity · Solution Consulting**
-
-<br>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-1A2B49?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/khalid3abdelrahman)
 [![GitHub](https://img.shields.io/badge/GitHub-Explore_My_Work-1A2B49?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KhalidAbdelrahman)
