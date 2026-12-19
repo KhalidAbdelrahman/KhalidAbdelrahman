@@ -1,10 +1,17 @@
 <div align="center">
-<p align="center">
-  <img src="assets/github-banner.png"
-       alt="Khalid Abdelrahman | Technology Advisory"
-       width="500"
-       height="160">
-</p>
+<div align="center">
+
+# Khalid Abdelrahman
+
+### Technology Advisory | AI, Cloud & Security
+
+**Presales Consultant | Microsoft AI & Cloud Solutions**
+
+📍 Cairo, Egypt
+
+*Connecting business challenges with technology that makes sense.*
+
+</div>
 <br>
 
 ### Presales Consultant | Microsoft AI & Cloud Solutions
