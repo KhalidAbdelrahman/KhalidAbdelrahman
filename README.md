@@ -1,7 +1,10 @@
 <div align="center">
 
-<img src="assets/github-banner.png" alt="Khalid Abdelrahman | Technology Advisory" width="100%">
-
+<p align="center">
+  <img src="assets/github-banner.png"
+       alt="Khalid Abdelrahman | Technology Advisory"
+       width="500">
+</p>
 <br>
 
 ### Presales Consultant | Microsoft AI & Cloud Solutions
